@@ -9,7 +9,7 @@ Le projet est construit avec **Stack**, l’outil officiel de build Haskell, pou
 ---
 
 
-## 🚀 Installation et exécution
+## 🚀 Installation
 
 ### 🧰 Prérequis
 - [Haskell Stack](https://docs.haskellstack.org/en/stable/install_and_upgrade/)
@@ -20,8 +20,6 @@ Clone le dépôt et installe les dépendances :
 ```bash
 git clone https://github.com/dmelenotte/Image_compressor.git
 cd Image_compressor
-stack setup
-stack build
 ```
 
 ---
@@ -32,27 +30,27 @@ stack build
 
 Pour exécuter le programme principal après la compilation :
 
-# Compilation complète
+#### Compilation complète
 ```bash
 make
 ```
-*
-# Lancer le programme après build
+
+#### Lancer le programme après build
 ```bash
 ./imageCompressor ./images/input.png ./images/output.png
 ```
 
-# Nettoyer le binaire
+#### Nettoyer le binaire
 ```bash
 make clean
 ```
 
-# Supprimer complètement tous les fichiers de build
+#### Supprimer complètement tous les fichiers de build
 ```bash
 make fclean
 ```
 
-# Reconstruire à partir de zéro
+#### Reconstruire à partir de zéro
 ```bash
 make re
 ```
